@@ -1,0 +1,15 @@
+.head {
+  margin: 10px 0;
+  padding: 10px;
+  border-bottom: 0.5px solid rgba(2, 2, 2, 0.123);
+}
+
+h1 {
+  margin-left: 15px;
+  display: inline-block;
+}
+
+span {
+  font-size: 22px;
+  margin-left: 10px;
+}

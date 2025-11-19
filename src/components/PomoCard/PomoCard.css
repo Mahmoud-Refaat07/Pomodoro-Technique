@@ -1,0 +1,68 @@
+.pomo-container {
+  width: 550px;
+  background-color: rgba(240, 240, 240, 0.151);
+  margin: 20px auto;
+  text-align: center;
+  border-radius: 5px;
+  height: 350px;
+}
+
+.pomodoro,
+.short-break,
+.long-break {
+  display: inline-block;
+  margin: 30px 0;
+}
+
+.pomodoro button,
+.short-break button,
+.long-break button {
+  margin: 2px 20px;
+  background-color: transparent;
+  border: none;
+  font-size: 18px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: normal;
+}
+
+.active {
+  font-weight: bold;
+  background-color: rgba(43, 41, 41, 0.5);
+}
+
+.timer {
+  margin-top: 20px;
+}
+
+.timer h2 {
+  font-size: 100px;
+}
+
+.btn-option {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn-option .start-btn button {
+  margin: 30px 20px;
+  background-color: #fff;
+  border: none;
+  font-size: 30px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: normal;
+  padding: 10px 30px;
+  color: rgb(186, 73, 73);
+  text-transform: uppercase;
+}
+
+.btn-option .forward-btn p {
+  font-size: 28px;
+  cursor: pointer;
+  transition: opacity 0.5s;
+}
+.btn-option .forward-btn p:hover {
+  opacity: 0.5;
+}
